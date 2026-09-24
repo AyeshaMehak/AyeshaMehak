@@ -1,7 +1,7 @@
 ## Hi 👋, I'm Ayesha Mehak:
 ### I'm a Developer, Student and Tech Explorer
 
-  ▸ 🔭 Currently working as a Frontend Developer, building modern and scalable web applications.<br>  ▸ 🌱 Expanding my skills from Frontend to Full-Stack development, with a strong focus on real world projects.<br>  ▸ 👯 Looking to collaborate with passionate developers to build impactful SaaS products.<br>  ▸ 👨‍💻 All of my projects are available at https://dev-ayesha-mehak.vercel.app<br>  ▸ 📝 Read my articles on https://dev-ayesha-mehak.vercel.app/articles<br>  ▸ 💬 If you love building, learning, and shipping great products; let’s connect!<br>  ▸ 🌙 Fun Fact: I code best when everyone else is asleep.
+  ▸ 🔭 Currently working as a Frontend Developer, building modern and scalable web applications.<br>  ▸ 🌱 Expanding my skills from Frontend to Full-Stack development, with a strong focus on real world projects.<br>  ▸ 👯 Looking to collaborate with passionate developers to build impactful SaaS products.<br>  ▸ 👨‍💻 All of my projects are available at https://dev-ayesha-mehak.vercel.app<br>  ▸ 💬 If you love building, learning, and shipping great products; let’s connect!<br>  ▸ 🌙 Fun Fact: I code best when everyone else is asleep.
 
 
 ## Socials:
